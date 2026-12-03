@@ -19,7 +19,7 @@
 void np_config_defaults(np_linux_config_t *cfg)
 {
     memset(cfg, 0, sizeof(*cfg));
-    snprintf(cfg->api, sizeof(cfg->api), "https://newspaper.brushknight.com");
+    snprintf(cfg->api, sizeof(cfg->api), "https://newspaper.sh");
     snprintf(cfg->data_dir, sizeof(cfg->data_dir), "/var/lib/newspaper");
     cfg->sim_refresh_ms = 3000;
     cfg->sim_rest_ms = EL133UF1_MIN_REFRESH_INTERVAL_MS;

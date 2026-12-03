@@ -17,7 +17,7 @@ extern "C" {
 #endif
 
 typedef struct {
-    const char *api_base;    /* for example https://newspaper.brushknight.com, no trailing slash needed */
+    const char *api_base;    /* for example https://newspaper.sh, no trailing slash needed */
     const char *hardware_id; /* stable label, for example esp32-a1b2c3d4e5f6 */
     const char *firmware;    /* version string */
     bool emulator;           /* adds "emulator": true to the pairing request */

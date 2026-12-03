@@ -241,7 +241,7 @@ elif [ "$start" -eq 1 ]; then
 fi
 echo
 echo "The panel shows a pairing code once the Pi is online. Add the display at"
-echo "https://newspaper.brushknight.com/app/pair, or ask your assistant to adopt it."
+echo "https://newspaper.sh/app/pair, or ask your assistant to adopt it."
 }
 
 main "$@"

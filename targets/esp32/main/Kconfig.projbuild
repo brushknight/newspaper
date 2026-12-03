@@ -2,7 +2,7 @@ menu "Morning Newspaper display"
 
     config NP_API_BASE_URL
         string "Platform API base URL"
-        default "https://newspaper.brushknight.com"
+        default "https://newspaper.sh"
         help
             Base URL of the Morning Newspaper platform. For local development
             point it at the mock server, for example http://192.168.1.20:8787.

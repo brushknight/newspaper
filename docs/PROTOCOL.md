@@ -1,6 +1,6 @@
 # Device protocol, version 1
 
-How a display (a real ESP32 board or the browser emulator) talks to the Morning Newspaper platform. All paths are under the platform's API base, for example `https://newspaper.brushknight.com`. All bodies are JSON unless stated. Times are RFC 3339 UTC.
+How a display (a real ESP32 board or the browser emulator) talks to the Morning Newspaper platform. All paths are under the platform's API base, for example `https://newspaper.sh`. All bodies are JSON unless stated. Times are RFC 3339 UTC.
 
 A display is a dumb reader. It never lays out a page. The platform sends it finished frames in the panel's own pixel format.
 
@@ -22,8 +22,8 @@ A new display has no credentials. It asks for a pairing code, shows it, and wait
 {
   "device_code": "64+ random url-safe characters, secret, never shown",
   "user_code": "K7QF-3MXD",
-  "verification_uri": "https://newspaper.brushknight.com/app/pair",
-  "verification_uri_complete": "https://newspaper.brushknight.com/app/pair?code=K7QF-3MXD",
+  "verification_uri": "https://newspaper.sh/app/pair",
+  "verification_uri_complete": "https://newspaper.sh/app/pair?code=K7QF-3MXD",
   "expires_in": 900,
   "interval": 5
 }

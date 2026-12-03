@@ -3,7 +3,7 @@
 // object that the WebAssembly HAL (targets/wasm/main.c) calls into.
 //
 // Query parameters (all optional):
-//   api=URL        platform base URL (default https://newspaper.brushknight.com;
+//   api=URL        platform base URL (default https://newspaper.sh;
 //                  "self" means the origin this page is served from)
 //   speed=1|4|instant      panel time scale (default 1, real time)
 //   colors=panel|ideal     ink colours as on the panel, or pure colours
@@ -28,7 +28,7 @@
 
   function resolveApi() {
     const raw = params.get('api');
-    if (!raw) return 'https://newspaper.brushknight.com';
+    if (!raw) return 'https://newspaper.sh';
     if (raw === 'self') return location.origin;
     try {
       return new URL(raw, location.href).href.replace(/\/+$/, '');
