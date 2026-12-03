@@ -33,7 +33,7 @@ static int failures;
 
 static np_app_t app; /* large (it holds the JSON buffer), so not on the stack */
 static const np_app_config_t CONFIG = {
-    .api_base = "https://newspaper.brushknight.com/",
+    .api_base = "https://newspaper.sh/",
     .hardware_id = "test-0001",
     .firmware = "0.0.0-test",
     .emulator = false,
@@ -607,8 +607,8 @@ static void test_setup_screens(void)
     collect_t c = { .frame = calloc(1, NP_FRAME_BYTES) };
 
     np_pair_view_t pair = {
-        .qr_text = "https://newspaper.brushknight.com/app/pair?code=K7QF-3MXD",
-        .display_url = "https://newspaper.brushknight.com/app/pair",
+        .qr_text = "https://newspaper.sh/app/pair?code=K7QF-3MXD",
+        .display_url = "https://newspaper.sh/app/pair",
         .user_code = "K7QF-3MXD",
         .footer = "esp32-a1b2c3d4e5f6 | firmware 0.1.0",
     };

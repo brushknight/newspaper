@@ -194,8 +194,8 @@ static int h_request(void *ctx, const np_http_request_t *req, np_http_body_cb cb
         snprintf(text, sizeof(text),
                  "{\"device_code\":\"devcode-%d-abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789_-\","
                  "\"user_code\":\"K7QF-3MX%c\","
-                 "\"verification_uri\":\"https://newspaper.brushknight.com/app/pair\","
-                 "\"verification_uri_complete\":\"https://newspaper.brushknight.com/app/pair?code=K7QF-3MX%c\","
+                 "\"verification_uri\":\"https://newspaper.sh/app/pair\","
+                 "\"verification_uri_complete\":\"https://newspaper.sh/app/pair?code=K7QF-3MX%c\","
                  "\"expires_in\":%d,\"interval\":%d}",
                  f->pair_serial, 'A' + f->pair_serial, 'A' + f->pair_serial, f->pair_expires_in, f->pair_interval);
         send_text(cb, user, text);

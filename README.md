@@ -12,7 +12,7 @@
 
 **Open firmware for a wall display that shows your own daily newspaper on a six-colour e-ink panel.**
 
-The Morning Newspaper is a private daily paper that your AI assistant writes for you. This repo is the part that hangs on the wall: a 13.3 inch E Ink Spectra 6 panel driven by an ESP32-S3, or by a Raspberry Pi that the panel plugs onto. The cloud sends finished pages; the display just pairs, fetches and draws. The firmware is open so that anybody can build a display and attach it to the platform at https://newspaper.brushknight.com. The same code also runs in your browser as an emulator, so you can try it before you own any hardware.
+The Morning Newspaper is a private daily paper that your AI assistant writes for you. This repo is the part that hangs on the wall: a 13.3 inch E Ink Spectra 6 panel driven by an ESP32-S3, or by a Raspberry Pi that the panel plugs onto. The cloud sends finished pages; the display just pairs, fetches and draws. The firmware is open so that anybody can build a display and attach it to the platform at https://newspaper.sh. The same code also runs in your browser as an emulator, so you can try it before you own any hardware.
 
 > **Honest status:** the panel driver is UNTESTED ON HARDWARE. The panel had not arrived when this was written. The Raspberry Pi program has only run without hardware, and the Raspberry Pi image has never been booted. Everything else below says plainly what has been run and what has not.
 
@@ -34,7 +34,7 @@ There are two ways to build a display. Both run the same application and panel d
 - **An ESP32-S3 board** with 4 MB of flash or more. PSRAM is not needed; frames are streamed to the panel.
 - **Three push buttons:** Next, Back and Home. The Inky Impression has buttons of its own that can serve.
 - **A USB-C cable that carries data**, for flashing and for power.
-- **An account** on https://newspaper.brushknight.com.
+- **An account** on https://newspaper.sh.
 
 Which board is tested? **None yet.** No board has been chosen and the firmware has never run on a chip. Every pin is a build option with a sensible default; the wiring table is in [docs/HARDWARE.md](docs/HARDWARE.md). If you wire one up, expect to debug the panel driver.
 
@@ -43,7 +43,7 @@ Which board is tested? **None yet.** No board has been chosen and the firmware h
 - **The panel:** the Pimoroni Inky Impression 13.3", which plugs straight onto the Pi's 40 pin header. Its buttons A, B and C are Next, Back and Home.
 - **A Raspberry Pi Zero 2 W** (the original Zero W works too, more slowly), with its header soldered on.
 - **A microSD card** of 1 GB or more, and a USB power supply for the Pi.
-- **An account** on https://newspaper.brushknight.com.
+- **An account** on https://newspaper.sh.
 
 The Pi stays powered all the time, so it uses more power than the sleeping ESP32 (not measured). Nothing has run on a real Pi yet; pins and sources are in [docs/HARDWARE.md](docs/HARDWARE.md#raspberry-pi).
 
@@ -64,7 +64,7 @@ The Pi stays powered all the time, so it uses more power than the sleeping ESP32
 
 3. **Add the display to your account.** The panel now shows a second QR code and a code like `K7QF-3MXD`. Do one of:
    - scan the QR code with your phone,
-   - open https://newspaper.brushknight.com/app/pair and type the code,
+   - open https://newspaper.sh/app/pair and type the code,
    - ask your assistant to adopt it ("adopt display K7QF-3MXD and call it Kitchen").
 
 The front page appears as soon as the panel is allowed to refresh again, within about three minutes.
@@ -99,7 +99,7 @@ Settings come from the query string:
 
 | Parameter | Meaning |
 | --- | --- |
-| `api=URL` | Platform base URL. Default `https://newspaper.brushknight.com`. `self` means the origin the page is served from. |
+| `api=URL` | Platform base URL. Default `https://newspaper.sh`. `self` means the origin the page is served from. |
 | `speed=1`, `4` or `instant` | Panel time scale. `instant` refreshes in a quarter of a second and drops the rest period. |
 | `colors=panel` or `ideal` | Ink colours as on the panel, or pure colours. |
 | `device=NAME` | Storage namespace, so several virtual displays can live in one browser. |
@@ -203,7 +203,7 @@ node tools/mock-server/adopt.js                      # in another terminal; then
 
 `--sim-rest-ms` shortens the panel's 180 second rest; only no-hardware mode accepts it. `node tools/e2e/linux-e2e.js --bin build-linux/newspaper` runs this loop as a check (pairing, adoption with `adopt.js`, page 1 and page 2 byte for byte, the token file's mode, a clean stop and restart); `--real-rest` keeps the 180 seconds.
 
-To run a local emulator build against the real platform, serve `targets/wasm/dist` from any static host and open it with `?api=https://newspaper.brushknight.com`.
+To run a local emulator build against the real platform, serve `targets/wasm/dist` from any static host and open it with `?api=https://newspaper.sh`.
 
 ## How it works
 
