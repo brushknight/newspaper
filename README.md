@@ -256,7 +256,7 @@ tests/                 host unit tests (CMake + ctest)
 tools/mock-server/     mock platform        tools/e2e/   headless browser check
 tools/fonts/           font generator and font licences
 third_party/qrcodegen/ Nayuki's QR Code generator (MIT), unmodified
-docs/                  PROTOCOL.md, HARDWARE.md, FLASHING.md
+docs/                  PROTOCOL.md, HARDWARE.md, FLASHING.md, code-style.md (patterns for contributors)
 ```
 
 ## Protocol
