@@ -280,9 +280,9 @@ Not tested:
 
 - **Anything on real hardware.** The firmware has never run on a chip. That covers the SPI panel driver and its init sequence, BUSY handling, holding a chip select low while a frame downloads, the captive portal on real phones, NVS, button debounce and wake, and deep sleep.
 - **Anything on a real Raspberry Pi:** spidev and the GPIO lines, the buttons, `install.sh` and `uninstall.sh`, the systemd unit, and the program against a real Raspberry Pi OS.
-- **The Raspberry Pi image.** It has never been built in full (only configured) and never booted: Wi-Fi from `newspaper-wifi.txt`, the read only root, the data partition, NTP, module loading and device permissions are all unproven.
+- **The Raspberry Pi image.** It has been built in full by `.github/workflows/image.yml`, but never booted: Wi-Fi from `newspaper-wifi.txt`, the read only root, the data partition, NTP, module loading and device permissions are all unproven.
 - **The real platform.** Only the mock has been exercised from this repo, in the browser and nowhere else.
-- **The CI and release workflows.** They are written but have not run on GitHub yet; the image workflow (`.github/workflows/image.yml`) least of all.
+- **The release workflow.** CI runs on every push and pull request, and the image workflow has been run by hand, but no release has been published yet, so `.github/workflows/release.yml` has not run.
 - The simulator's refresh animation is an impression of a Spectra 6 refresh, not a measurement.
 
 Known gaps: no battery gauge (mains power is assumed), no over-the-air update, `quiet_hours` and `timezone` from the platform are ignored, and the Wi-Fi setup network is open. The Raspberry Pi image has no `Newspaper-XXXX` setup network yet (Wi-Fi comes from a text file), and updating it means writing a new image.
