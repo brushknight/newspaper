@@ -3,7 +3,7 @@
 Two installation options:
 
 - [ESP32-S3](#esp32-s3): an ESP32-S3 board wired to the panel.
-- [Raspberry Pi](#raspberry-pi): a Raspberry Pi Zero 2 W (or Zero W) with the Inky Impression 13.3" plugged onto its header, either with [the flashable image](#raspberry-pi-the-flashable-image) or with [Raspberry Pi OS and the install script](#raspberry-pi-raspberry-pi-os-and-installsh).
+- [Raspberry Pi](#raspberry-pi): a Raspberry Pi Zero 2 W with the Inky Impression 13.3" plugged onto its header, either with [the flashable image](#raspberry-pi-the-flashable-image) or with [Raspberry Pi OS and the install script](#raspberry-pi-raspberry-pi-os-and-installsh). The original Zero W works only with Raspberry Pi OS and the install script.
 
 # ESP32-S3
 
@@ -63,7 +63,7 @@ The display starts in Wi-Fi setup: the panel shows a QR code for the `Newspaper-
 
 ## Raspberry Pi: the flashable image
 
-`newspaper-display-<version>-rpizero2w.img.xz` (Raspberry Pi Zero 2 W) and `newspaper-display-<version>-rpizerow.img.xz` (the original Zero W) are small Linux systems built with Buildroot that start straight into the display. There is no desktop, no SSH and nothing else listening on the network.
+`newspaper-display-<version>-rpizero2w.img.xz` is a small Linux system for the Raspberry Pi Zero 2 W, built with Buildroot, that starts straight into the display. There is no desktop, no SSH and nothing else listening on the network.
 
 ### Write the card
 
