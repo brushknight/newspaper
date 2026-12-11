@@ -41,7 +41,7 @@ Which board is tested? **None yet.** No board has been chosen and the firmware h
 **Option B: Raspberry Pi** (no wiring: the panel is a HAT)
 
 - **The panel:** the Pimoroni Inky Impression 13.3", which plugs straight onto the Pi's 40 pin header. Its buttons A, B and C are Next, Back and Home.
-- **A Raspberry Pi Zero 2 W** (the original Zero W works too, more slowly), with its header soldered on.
+- **A Raspberry Pi Zero 2 W**, with its header soldered on. (The original Zero W can run the program on 32-bit Raspberry Pi OS with the install script, more slowly; there is no image for it.)
 - **A microSD card** of 1 GB or more, and a USB power supply for the Pi.
 - **An account** on https://newspaper.brushknight.com.
 
